@@ -1,0 +1,222 @@
+{
+  "model": "captrace-demo/1",
+  "currency": "SGD",
+  "input_count": 9,
+  "unique_count": 8,
+  "replays": {
+    "RETURN-1": 1
+  },
+  "trace": [
+    {
+      "id": "DEC-A",
+      "kind": "sale",
+      "account": "ACCT-7",
+      "posting_month": "2026-12",
+      "cap_month": "2026-12",
+      "at_utc": "2026-12-31T15:40:00+00:00",
+      "delta_minor": 1000,
+      "cap_used_before": 0,
+      "cap_used_after": 1000,
+      "limits": {
+        "requested": 2000,
+        "ratio_floor": 1000,
+        "order_cap": 1100,
+        "origin_month_remaining": 1800
+      },
+      "binding": [
+        "ratio_floor"
+      ],
+      "rules": [
+        "grant-guard"
+      ]
+    },
+    {
+      "id": "DEC-B",
+      "kind": "sale",
+      "account": "ACCT-7",
+      "posting_month": "2026-12",
+      "cap_month": "2026-12",
+      "at_utc": "2026-12-31T15:50:00+00:00",
+      "delta_minor": 800,
+      "cap_used_before": 1000,
+      "cap_used_after": 1800,
+      "limits": {
+        "requested": 1500,
+        "ratio_floor": 1250,
+        "order_cap": 1100,
+        "origin_month_remaining": 800
+      },
+      "binding": [
+        "origin_month_remaining"
+      ],
+      "rules": [
+        "grant-guard"
+      ]
+    },
+    {
+      "id": "JAN-A",
+      "kind": "sale",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2027-01",
+      "at_utc": "2026-12-31T16:01:00+00:00",
+      "delta_minor": 1100,
+      "cap_used_before": 0,
+      "cap_used_after": 1100,
+      "limits": {
+        "requested": 2500,
+        "ratio_floor": 2250,
+        "order_cap": 1100,
+        "origin_month_remaining": 1800
+      },
+      "binding": [
+        "order_cap"
+      ],
+      "rules": [
+        "grant-guard"
+      ]
+    },
+    {
+      "id": "RETURN-1",
+      "kind": "return",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2026-12",
+      "at_utc": "2026-12-31T16:03:00+00:00",
+      "delta_minor": -249,
+      "cap_used_before": 1800,
+      "cap_used_after": 1551,
+      "limits": {
+        "original_grant": 1000,
+        "original_base": 4001,
+        "cumulative_returned_base": 1000,
+        "cumulative_released": 249
+      },
+      "binding": [
+        "cumulative_original_grant"
+      ],
+      "rules": [
+        "refund-carry",
+        "origin-bucket"
+      ]
+    },
+    {
+      "id": "JAN-B",
+      "kind": "sale",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2027-01",
+      "at_utc": "2026-12-31T16:04:00+00:00",
+      "delta_minor": 700,
+      "cap_used_before": 1100,
+      "cap_used_after": 1800,
+      "limits": {
+        "requested": 2500,
+        "ratio_floor": 2250,
+        "order_cap": 1100,
+        "origin_month_remaining": 700
+      },
+      "binding": [
+        "origin_month_remaining"
+      ],
+      "rules": [
+        "grant-guard"
+      ]
+    },
+    {
+      "id": "RETURN-2",
+      "kind": "return",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2026-12",
+      "at_utc": "2026-12-31T22:00:00+00:00",
+      "delta_minor": -751,
+      "cap_used_before": 1551,
+      "cap_used_after": 800,
+      "limits": {
+        "original_grant": 1000,
+        "original_base": 4001,
+        "cumulative_returned_base": 4001,
+        "cumulative_released": 1000
+      },
+      "binding": [
+        "cumulative_original_grant"
+      ],
+      "rules": [
+        "refund-carry",
+        "origin-bucket"
+      ]
+    },
+    {
+      "id": "RETURN-3",
+      "kind": "return",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2027-01",
+      "at_utc": "2026-12-31T23:00:00+00:00",
+      "delta_minor": -122,
+      "cap_used_before": 1800,
+      "cap_used_after": 1678,
+      "limits": {
+        "original_grant": 1100,
+        "original_base": 9000,
+        "cumulative_returned_base": 1000,
+        "cumulative_released": 122
+      },
+      "binding": [
+        "cumulative_original_grant"
+      ],
+      "rules": [
+        "refund-carry",
+        "origin-bucket"
+      ]
+    },
+    {
+      "id": "JAN-C",
+      "kind": "sale",
+      "account": "ACCT-7",
+      "posting_month": "2027-01",
+      "cap_month": "2027-01",
+      "at_utc": "2026-12-31T23:01:00+00:00",
+      "delta_minor": 122,
+      "cap_used_before": 1678,
+      "cap_used_after": 1800,
+      "limits": {
+        "requested": 400,
+        "ratio_floor": 400,
+        "order_cap": 1100,
+        "origin_month_remaining": 122
+      },
+      "binding": [
+        "origin_month_remaining"
+      ],
+      "rules": [
+        "grant-guard"
+      ]
+    }
+  ],
+  "origin_cap_used": [
+    {
+      "account": "ACCT-7",
+      "month": "2026-12",
+      "minor": 800
+    },
+    {
+      "account": "ACCT-7",
+      "month": "2027-01",
+      "minor": 1800
+    }
+  ],
+  "posted_net_credit": [
+    {
+      "account": "ACCT-7",
+      "month": "2026-12",
+      "minor": 1800
+    },
+    {
+      "account": "ACCT-7",
+      "month": "2027-01",
+      "minor": 800
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "private_demo_only": true,
+  "scope": "skills only",
+  "byteSha256": "9db3d391ac6952066bd41262c3d6c4bda80d846f850980a171dd30c72a67c508",
+  "stateRoot": "sha256-62c8edf572a103f5cf1391236e5ac580a92e584a23855d24b1bc415a5cbbd65a",
+  "verified_sources": 4,
+  "negative_control_hits": 0,
+  "versions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.6",
+    "@knolo/core": "6.2.7"
+  },
+  "queries": [
+    {
+      "rule": "grant-guard",
+      "query": "How are requested credit, basis points, order ceiling and unused monthly quota combined?",
+      "rank": 1,
+      "objectId": "sha256-f469a0a248b7da57009d809a95efd34e8fb2ac62262011d3cb749f8338258985",
+      "receipt": "qr_54763e967d374d98bca16042",
+      "sourceSha256": "62474efb6c5895c1867182cf31955766c8a1425a6f63073bb455e438711a3841",
+      "verified": true,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    {
+      "rule": "refund-carry",
+      "query": "How are tiny partial returns rounded against the actual historical grant without losing a unit?",
+      "rank": 1,
+      "objectId": "sha256-f1b4100c51f32a8acec24ade5efe70bdadb4889ad27e56baeeed29b169e9c50f",
+      "receipt": "qr_a936571618ce4fd09e771881",
+      "sourceSha256": "94db2b3ed95bff44345a58e889c2ef2ad2947df2b71f5e167151dfc473a0b130",
+      "verified": true,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    {
+      "rule": "origin-bucket",
+      "query": "Which month regains quota headroom when a sale is returned in a later posting month?",
+      "rank": 1,
+      "objectId": "sha256-43d6443a2294e114777a0506e5cef53e493aa5c9565409f1ee3c5737d72dcd1c",
+      "receipt": "qr_7d0d2617a7524e90bcd16e16",
+      "sourceSha256": "c4f277ceb7c87e78b458d3762a48163a21fd14658dcef64bca9e6fe524b4f82c",
+      "verified": true,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    },
+    {
+      "rule": "event-order",
+      "query": "What happens to an ambiguous source sequence or conflicting replay at the same instant?",
+      "rank": 1,
+      "objectId": "sha256-3b62fb6f88769e77ab7a9d565748701f25a980846b9d25d9777e7bc7f0029ee9",
+      "receipt": "qr_eaa43695e3d2442d9352c278",
+      "sourceSha256": "aa0c4dc93d2b3fa773e6d465eda04a507eb17da758bf2bb67401ef91b0c0fae9",
+      "verified": true,
+      "integrity": "record-and-replay",
+      "decision": "allow"
+    }
+  ],
+  "meaning": "Official local record/replay and exact rule-text match. Neither authenticates financial subject matter nor payout."
+}

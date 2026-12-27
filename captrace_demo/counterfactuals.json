@@ -1,0 +1,114 @@
+{
+  "purpose": "Counterfactual lab only; every alternative is intentionally contrary to the fictional policy.",
+  "currency": "SGD",
+  "accepted_input_rows": 9,
+  "unique_events": 8,
+  "compared_with_independent_rational_oracle": true,
+  "experiments": {
+    "per_return": {
+      "meaning": "Round each return separately",
+      "changed_events": 1,
+      "first_witness": {
+        "id": "RETURN-2",
+        "expected_delta_minor": -751,
+        "hypothetical_delta_minor": -750,
+        "expected_bucket": "2026-12",
+        "hypothetical_bucket": "2026-12"
+      },
+      "all_witnesses": [
+        {
+          "id": "RETURN-2",
+          "expected_delta_minor": -751,
+          "hypothetical_delta_minor": -750,
+          "expected_bucket": "2026-12",
+          "hypothetical_bucket": "2026-12"
+        }
+      ],
+      "final_net_difference_minor": 1
+    },
+    "posting_month": {
+      "meaning": "Release quota in posting month",
+      "changed_events": 4,
+      "first_witness": {
+        "id": "RETURN-1",
+        "expected_delta_minor": -249,
+        "hypothetical_delta_minor": -249,
+        "expected_bucket": "2026-12",
+        "hypothetical_bucket": "2027-01"
+      },
+      "all_witnesses": [
+        {
+          "id": "RETURN-1",
+          "expected_delta_minor": -249,
+          "hypothetical_delta_minor": -249,
+          "expected_bucket": "2026-12",
+          "hypothetical_bucket": "2027-01"
+        },
+        {
+          "id": "JAN-B",
+          "expected_delta_minor": 700,
+          "hypothetical_delta_minor": 949,
+          "expected_bucket": "2027-01",
+          "hypothetical_bucket": "2027-01"
+        },
+        {
+          "id": "RETURN-2",
+          "expected_delta_minor": -751,
+          "hypothetical_delta_minor": -751,
+          "expected_bucket": "2026-12",
+          "hypothetical_bucket": "2027-01"
+        },
+        {
+          "id": "JAN-C",
+          "expected_delta_minor": 122,
+          "hypothetical_delta_minor": 400,
+          "expected_bucket": "2027-01",
+          "hypothetical_bucket": "2027-01"
+        }
+      ],
+      "final_net_difference_minor": 527
+    },
+    "uncapped_return": {
+      "meaning": "Reverse the uncapped base rate",
+      "changed_events": 4,
+      "first_witness": {
+        "id": "RETURN-1",
+        "expected_delta_minor": -249,
+        "hypothetical_delta_minor": -250,
+        "expected_bucket": "2026-12",
+        "hypothetical_bucket": "2026-12"
+      },
+      "all_witnesses": [
+        {
+          "id": "RETURN-1",
+          "expected_delta_minor": -249,
+          "hypothetical_delta_minor": -250,
+          "expected_bucket": "2026-12",
+          "hypothetical_bucket": "2026-12"
+        },
+        {
+          "id": "RETURN-2",
+          "expected_delta_minor": -751,
+          "hypothetical_delta_minor": -750,
+          "expected_bucket": "2026-12",
+          "hypothetical_bucket": "2026-12"
+        },
+        {
+          "id": "RETURN-3",
+          "expected_delta_minor": -122,
+          "hypothetical_delta_minor": -250,
+          "expected_bucket": "2027-01",
+          "hypothetical_bucket": "2027-01"
+        },
+        {
+          "id": "JAN-C",
+          "expected_delta_minor": 122,
+          "hypothetical_delta_minor": 250,
+          "expected_bucket": "2027-01",
+          "hypothetical_bucket": "2027-01"
+        }
+      ],
+      "final_net_difference_minor": 0
+    }
+  }
+}

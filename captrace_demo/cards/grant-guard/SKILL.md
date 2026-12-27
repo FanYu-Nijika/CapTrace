@@ -1,0 +1,2 @@
+# grant-guard | Limit a fictional credit grant
+For a sale in one configured currency, calculate four bounds in integer minor units: what was requested, the configured absolute per-sale ceiling, the eligible merchandise value times the policy's basis-point rate rounded down once, and the unused quota of this account's local sale month. Grant only the smallest; report all tied binding bounds. Never grant from another account's quota. A missing distinct event key or currency conflict is not extra quota. Local policy, not a law or the terms of a real merchant.

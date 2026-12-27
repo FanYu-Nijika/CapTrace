@@ -1,0 +1,7 @@
+{
+  "currency": "SGD",
+  "offset_minutes": 480,
+  "rate_bps": 2500,
+  "order_cap_minor": 1100,
+  "month_cap_minor": 1800
+}
